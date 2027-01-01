@@ -151,13 +151,12 @@
 Русский и английский язык, 12 тем, включая тёмную и светлую Minecraft, свой акцентный цвет и переназначение горячих клавиш.
 
 - **Анимации:** отклик на нажатие, движение карточек, переходы между темами. Каждую можно отключить.
-- **Звуки:** нажатия, вкладки и сохранение. По умолчанию выключены.
 - **Погода:** дождь, снег или листья с настройкой размера, количества, скорости и ветра.
 - **Liquid Glass** для обычных тем, пиксельные эффекты для тем Minecraft.
 
 ![Настройки интерфейса](https://raw.githubusercontent.com/Nagivka/MollyStudio/main/docs/images/settings.png)
 
-<sub>Анимации, эффекты и звуки настраиваются отдельно.</sub>
+<sub>Анимации и эффекты настраиваются отдельно.</sub>
 
 ![Атмосферные эффекты](https://raw.githubusercontent.com/Nagivka/MollyStudio/main/docs/images/weather.png)
 
@@ -167,6 +166,7 @@
 
 - **.mlst** — исходник со слоями и редактируемым текстом.
 - **PNG** — готовое изображение с прозрачностью, в масштабе от 1× до 16× и с обрезкой прозрачных полей.
+- **GIF, APNG, WebP, SVG** и анимированные текстуры Minecraft — через «Анимация и экспорт» в палитре команд (**Ctrl+K**).
 
 ![Экспорт в PNG](https://raw.githubusercontent.com/Nagivka/MollyStudio/main/docs/images/export.png)
 
@@ -200,7 +200,7 @@
 
 </details>
 
-Новые версии программа находит сама: «Настройки → О программе». Подробнее: [установка](https://github.com/Nagivka/MollyStudio/blob/main/docs/install.md), [совместимость и ограничения](https://github.com/Nagivka/MollyStudio/blob/main/docs/platform-compatibility.md).
+Новые версии программа находит сама: «Настройки → О программе». Подробнее: [установка](https://github.com/Nagivka/MollyStudio/blob/main/docs/install.md), [совместимость и ограничения](https://github.com/Nagivka/MollyStudio/blob/main/docs/platform-compatibility.md), [возможности 1.5.0](https://github.com/Nagivka/MollyStudio/blob/main/releases/1.5.0.md).
 
 ## Нашли баг?
 
